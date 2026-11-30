@@ -1,0 +1,11 @@
+S05 | Recycling collection session
+Session date: 23 November 2026
+Sample address card: R
+Permission: Team and Binta
+Time since the task began | Note type | Note
+00:21 | Session context | Starts from the regular collection message in a desktop inbox.
+00:52 | Observed action | Reads the preview and leaves the full message closed.
+01:17 | Participant words | Where can I check the address from here?
+01:42 | Researcher prompt | Points out that the full message contains a link to the address checker.
+02:14 | Observed action | Opens the full message, follows the link and enters the sample address.
+02:51 | Participant words | Now I'd use Thursday the 26th. I wish the preview said there was a link.

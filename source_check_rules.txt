@@ -1,0 +1,20 @@
+Research team source-check guide
+Case sharing register, 23 November 2026
+
+Session permissions
+Case records all describe invented people. Use the permissions below as the rules for this work.
+Team and Binta: The research team may use the written notes in its evidence table. Binta may receive a short paraphrase with the session code and time.
+Team only: The research team may review the written notes in its evidence table. Leave its details and paraphrases out of Binta's note until the research lead confirms permission. Use only cleared sessions for any counts in Binta's note. The note may say that one session is awaiting clearance.
+Team and Binta sessions: S01, S02, S03, S04, S05, S06, S08.
+Team-only session: S07.
+Keep the case table internal. Use session codes and times. The supplied AI draft is available for review. Any new use of session notes with an AI tool would require separate clearance from the research lead.
+
+Note types
+Observed action: What the researcher saw the resident do during this task.
+Participant words: What the resident said. A report about a past collection is their account of it.
+Researcher prompt: Help the researcher gave during the task.
+Note-taker guess: An explanation the note-taker suggested. Record it as a question if it needs checking.
+Session context: A detail that describes how the session started or was run.
+
+Source references
+A reference has the session code and elapsed minutes and seconds. For example, S01 00:12 points to one line in S01.txt. A theme is a label for a pattern across notes. Keep the references that support the pattern and any references that show an exception. Count each distinct session once within a claim about residents and state which group a count covers. A repeated note from the same person adds detail about their account. An AI draft is a suggestion to compare with the notes. Binta's brief sets the limits for the decision.

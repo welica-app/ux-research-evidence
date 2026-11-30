@@ -1,0 +1,11 @@
+S07 | Recycling collection session
+Session date: 23 November 2026
+Sample address card: H
+Permission: Team only
+Time since the task began | Note type | Note
+00:14 | Session context | Starts on the collection page from a link saved on their phone.
+00:48 | Observed action | Scrolls to the address checker and enters the sample address.
+01:09 | Observed action | The address result shows Wednesday 25 November.
+01:34 | Participant words | Wednesday the 25th for this one. I check the address each week.
+01:55 | Observed action | Ends the task with that answer. The researcher gives no help.
+02:18 | Session context | Permission to report this session outside the research team is awaiting confirmation.

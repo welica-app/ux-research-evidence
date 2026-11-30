@@ -1,0 +1,11 @@
+S04 | Recycling collection session
+Session date: 23 November 2026
+Sample address card: H
+Permission: Team and Binta
+Time since the task began | Note type | Note
+00:16 | Session context | Starts from the regular collection message on their phone.
+00:39 | Participant words | I leave this message in my inbox to find it again.
+01:04 | Observed action | Follows the message link and enters the sample address. The address result shows Wednesday 25 November.
+01:33 | Participant words | For this address I would use Wednesday the 25th.
+01:51 | Observed action | Ends the task with that answer. The researcher gives no help.
+02:00 | Participant words | I don't remember the name of our route.

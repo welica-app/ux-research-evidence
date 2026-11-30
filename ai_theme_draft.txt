@@ -1,0 +1,11 @@
+AI theme draft for review
+Recycling collection sessions, 23 November 2026
+
+T1. Everyone who started on the collection page used the wrong date.
+Draft references: S01 01:12, S02 02:18, S03 00:24, S06 02:35.
+
+T2. Some residents used the link in a collection message to reach their address result.
+Draft references: S04 01:04, S08 01:18.
+
+T3. Residents want a new text alert when their date changes.
+Draft references: S05 02:51, S06 03:04, S08 02:11.

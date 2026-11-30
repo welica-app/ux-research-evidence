@@ -1,0 +1,11 @@
+S02 | Recycling collection session
+Session date: 23 November 2026
+Sample address card: R
+Permission: Team and Binta
+Time since the task began | Note type | Note
+00:19 | Session context | Starts on the collection page after looking up the service name.
+00:58 | Observed action | Reads the general calendar and scrolls to the start of the address checker.
+01:39 | Observed action | Returns to the top of the page without entering the sample address.
+01:54 | Participant words | Last time I asked my neighbour which day it was.
+02:18 | Participant words | For this one I would go with Wednesday the 25th.
+02:39 | Observed action | Ends the task with that answer. The researcher gives no help.

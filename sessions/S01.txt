@@ -1,0 +1,11 @@
+S01 | Recycling collection session
+Session date: 23 November 2026
+Sample address card: R
+Permission: Team and Binta
+Time since the task began | Note type | Note
+00:12 | Session context | Starts on the collection page from a saved link on their phone.
+00:47 | Observed action | Stops at the general calendar and reads Wednesday 25 November.
+01:12 | Participant words | I would put it out on Wednesday the 25th.
+01:38 | Observed action | Closes the page and ends the task with that answer. The researcher gives no help.
+02:02 | Participant words | I only check again if something looks different.
+02:24 | Note-taker guess | May have assumed the general calendar covered the sample address.
